@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RainbowNews – Free News Reader</title>
+<link rel="stylesheet" href="newsreader.css">
+</head>
+<body>
+<header>
+  <div class="logo">📰 RainbowNews</div>
+  <div class="search">
+    <input id="q" placeholder="Search any news topic…">
+    <button id="go">Search</button>
+  </div>
+  <select id="edition"></select>
+</header>
+
+<div class="ticker"><div class="track" id="ticker">Loading headlines…</div></div>
+
+<nav class="chips" id="chips"></nav>
+
+<main>
+  <h2 id="title">Top Stories</h2>
+  <div class="grid" id="grid"></div>
+  <div class="foot">Free • No ads • No login — headlines open on the original publisher's website.</div>
+</main>
+<script src="newsreader.js"></script>
+</body>
+</html>
